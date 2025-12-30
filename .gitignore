@@ -1,0 +1,21 @@
+# Visual Studio 临时文件
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.aps
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.ipch
+
+# Qt 编译生成文件
+GeneratedFiles/
+Makefile*
+*.qmake.stash
+*.pro.user
+ui_*.h
+moc_*.cpp
+qrc_*.cpp
