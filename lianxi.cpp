@@ -56,6 +56,7 @@ lianxi::lianxi(QWidget *parent)
             ui.labelMessage->setText("你好，欢迎学习");
             });
 }
+
 lianxi::~lianxi()
 {}
 
